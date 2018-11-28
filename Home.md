@@ -21,7 +21,7 @@ A few character classes have "short cuts" to simplify usage:
 * `\w` - Any alphanumeric character including underscore.
 * `\W` - Any non alphanumeric character including underscore.
 
-###Defining a character class
+### Defining a character class
 
 Defining your own character classes.
 
@@ -31,7 +31,7 @@ Defining your own character classes.
 * `[^qwerty]` - Not the lower case letters q, w, e, r, t or y.
 * `gr[ae]y` - The word grey spelled with a or e
 
-Specify number of characters or groups (quantifiers)
+## Specify number of characters or groups (quantifiers)
 
 * `{n}` - Exactly n number of occurrences: `A{3}` matches "AAA", `[123]{2}` matches any combination of two of the numbers 1 2 and 3: "11", "12", "13", "21" etc.
 * `{n,m}` - Matches n through m number of occurrences: `A{2,3}` matches "AA" and "AAA", `[123]{1,3}` matches any combination of one through three of the numbers 1 2 and 3: "1", "12", "313", "22" etc.
