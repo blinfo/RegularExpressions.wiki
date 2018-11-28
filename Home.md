@@ -2,7 +2,7 @@
 
 * `e` - The character (or letter) "e".
 * `ussare` - The character sequence (string) "ussare".
-* `*`- Matches the previous character or group zero or more times.
+* `*` - Matches the previous character or group zero or more times.
 * `+` - Matches the previous character or group one or more times.
 * `?` - Matches the previous character or group zero or one time.
 * `|` - Use between characters or groups to mean a or b: `a|b`.
